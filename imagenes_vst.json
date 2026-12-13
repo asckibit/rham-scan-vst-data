@@ -2,6 +2,12 @@
   "version": "2026-12-13",
   "plugins": [
     {
+      "nombre": "1A equalizer",
+      "fabricante": "Audified",
+      "imagen": "https://audified.com/wp-content/uploads/2023/09/1A-EQUALIZER_RETINA_ROUND.png.webp",
+      "fuente": "https://audified.com/"
+    },
+    {
       "nombre": "Digitalis",
       "fabricante": "AberrantDSP",
       "imagen": "https://aberrantdsp.com/wp-content/uploads/2026/12/digitalis-product.webp",
