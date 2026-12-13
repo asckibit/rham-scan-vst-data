@@ -18,6 +18,18 @@
       "fabricante": "AberrantDSP",
       "imagen": "https://aberrantdsp.com/wp-content/uploads/2026/12/lofi-oddity-product.webp",
       "fuente": "https://aberrantdsp.com"
+    },
+    {
+      "nombre": "ShapeShifter",
+      "fabricante": "AberrantDSP",
+      "imagen": "https://aberrantdsp.com/wp-content/uploads/2026/12/shapeshifter-product-150x150.webp",
+      "fuente": "https://aberrantdsp.com"
+    },
+    {
+      "nombre": "SketchCassette II",
+      "fabricante": "AberrantDSP",
+      "imagen": "https://aberrantdsp.com/wp-content/uploads/2019/05/SketchCassetteSquare-300x300.jpg",
+      "fuente": "https://aberrantdsp.com"
     }
   ]
 }
