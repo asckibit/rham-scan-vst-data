@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-15",
   "plugins": [
     {
       "nombre": "1A Equalizer",
@@ -162,6 +162,12 @@
       "fabricante": "Antares",
       "imagen": "https://blackoctopus-sound.com/wp-content/uploads/2020/05/Autotune-Pro.jpg",
       "fuente": "https://blackoctopus-sound.com/"
+    },
+    {
+      "nombre": "apShaper",
+      "fabricante": "Antares",
+      "imagen": "https://apulsoft.ch/apshaper/shpr@2x.png",
+      "fuente": "https://apulsoft.ch/"
     }
   ]
 }
