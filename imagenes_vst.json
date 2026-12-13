@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-14",
   "plugins": [
     {
       "nombre": "1A Equalizer",
@@ -143,6 +143,12 @@
       "nombre": "Auto-Tune Access",
       "fabricante": "Antares",
       "imagen": "https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/P/PIF_04_19_03-dGBSH8HcL3s1nXrwxow3XGXo1Xiike4j.jpg",
+      "fuente": "https://www.soundonsound.com/"
+    },
+    {
+      "nombre": "Auto-Tune Artist",
+      "fabricante": "Antares",
+      "imagen": "https://dt7v1i9vyp3mf.cloudfront.net/styles/news_large/s3/imagelibrary/a/antares_spring_sale-G2j5m7xJLvmHFcQbdlVBFIhbTzkwW_xF.jpg",
       "fuente": "https://www.soundonsound.com/"
     },
     {
