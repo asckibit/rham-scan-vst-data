@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15",
+  "version": "2026-12-16",
   "plugins": [
     {
       "nombre": "1A Equalizer",
@@ -36,6 +36,108 @@
       "fabricante": "AberrantDSP",
       "imagen": "https://aberrantdsp.com/wp-content/uploads/2026/12/tectonic-product-300x300.webp",
       "fuente": "https://aberrantdsp.com"
+    },
+    {
+      "nombre": "ERA6_AudioCleanUpAssistant",
+      "fabricante": "Accusonus",
+      "imagen": "https://matthiasott.com/assets/pictures/_768xAUTO_crop_center-center_none/28906/Bildschirmfoto-2024-11-21-um-23.45.29.avif",
+      "fuente": "https://matthiasott.com/"
+    },
+    {
+      "nombre": "ERA6_DeBreath",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-107e94908643cc6b8d8df697d7cb5749f2e655a4__w-454__hmac-0a68bfc5888797a2b12d1b4dc741ffb365863a48/store/enhanced/items/ERABun6Pro/733708-~edited_de-breath-1.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_DeClipper",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-2dcc56404cbbd1c57a55a3d422bbbd688100711d__w-454__hmac-fbce460df6d33b8303ff4bd010ce11caf8cdc63f/store/enhanced/items/ERABun6Pro/bed25b-~edited_de-clipper-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_DeEsser",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-889507f20d2bda44bdd094320864550fb62a7112__w-454__hmac-68bb7346bcd8a70b2fbc632bb7b66471130f3cd0/store/enhanced/items/ERABun6Std/e7993a-~edited_de-esser-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_DeEsserPro",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-386a3505e54f10e1bd38289e52876b6b3f059fea__w-750__hmac-4e050882e55b90e6550dad290345c0e4bf159d53/store/enhanced/items/ERABun6Pro/7fd901-~edited_de-esser-pro-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_MouthDeClicker",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-a0c3e446794b6704ae4da2c03083fc7abd3f133d__w-454__hmac-f5329f2b7d0a0b989555d30625f0ebd5b4b5f7eb/store/enhanced/items/ERABun6Std/dba75b-~edited_mdc-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_NoiseRemover",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-015f3a0bc17590941535450cd89a6e822783372b__w-454__hmac-dbc17135f782f4b57aaade259b4cd3237ce38869/store/enhanced/items/ERABun6Std/bdeab0-~edited_noise-remover-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_NoiseRemoverPro",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-2d76c01438ec7bff1e578294c5208e7d90d3ee42__w-750__hmac-cf4c0a4a2c3453148477728274b551c98f3f3149/store/enhanced/items/ERABun6Pro/b8f404-~edited_noise-remover-pro-ui-1.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_PlosiveRemover",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-834bb8f683cbb32232616b32c5eb453a09bc7d38__w-454__hmac-99005e5f4599b2d65dbec2c22bb2637ecc16247c/store/enhanced/items/ERABun6Std/c609de-~edited_plosive-remover-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_ReverbRemover",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-2874f53b323094740dca47e36da5c0a55ecd8957__w-454__hmac-0b9e31ed23aeb6e43f62471753af38e384e1f84f/store/enhanced/items/ERABun6Std/b87529-~edited_reverb-remover-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_ReverbRemoverPro",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-4a053046ca74b983ef03314fd1685aaca1d5e70c__w-750__hmac-dc615807e7fa3f7a41ad00020bf89a93f1937483/store/enhanced/items/ERABun6Pro/4bb3c6-~edited_reverb-remover-pro-ui-1.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_VoiceAutoEQ",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-d8333f9af5cfe12182ff3ac3d348e7492ee8224f__w-454__hmac-0e1636ba04bb086757ae4a32d65bdb85a5d97ecc/store/enhanced/items/ERABun6Std/812baa-~edited_voice-auto-eq-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_VoiceDeepener",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-2f9b9bf69e0b8a30187ed39457e8d27a2a0a0b14__w-454__hmac-ed32357c1029dcabfa754e9f200e4feec9365e11/store/enhanced/items/ERABun6Std/32b138-~edited_voice-deepener-ui-1.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "ERA6_VoiceLeveler",
+      "fabricante": "Accusonus",
+      "imagen": "https://media.sweetwater.com/api/i/version-60e200ceb3e8ad06a9fafb1ed24b675420ab8786__w-454__hmac-52caa1345a55e62ff6dc36c43f4b0b8961297740/store/enhanced/items/ERABun6Std/bd2a65-~edited_voice-leveler-ui.jpg",
+      "fuente": "https://www.sweetwater.com/"
+    },
+    {
+      "nombre": "VoiceChanger",
+      "fabricante": "Accusonus",
+      "imagen": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/a/accusonus_voice_changer_01-Dd0nqKwoenMb.me81Dh4hxSnI2L8URuc.jpg",
+      "fuente": "https://www.soundonsound.com/"
+    },
+    {
+      "nombre": "Remix",
+      "fabricante": "Acon Digital",
+      "imagen": "https://dt7v1i9vyp3mf.cloudfront.net/styles/header/s3/imagelibrary/a/acon_digital_remix_01-GWSQye4X8UsArfTWs5KgbpQze.EYhGpb.jpg",
+      "fuente": "https://www.soundonsound.com/"
+    },
+    {
+      "nombre": "Auto-Key",
+      "fabricante": "Antares",
+      "imagen": "https://ms.bestservice.com/w09/img_500x500/00009079.webp",
+      "fuente": "https://www.bestservice.com/"
     }
   ]
 }
